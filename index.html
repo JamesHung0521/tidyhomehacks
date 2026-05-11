@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO 基础标签 -->
+    <title>tidyhomehacks.com - Smart Home Organization & Storage Tips</title>
+    <meta name="description" content="Discover clever home organization and storage solutions for every room. Expert tips for kitchen, bedroom, closet, bathroom, garage, and small space organization.">
+    <meta name="keywords" content="home organization, storage solutions, closet organization, kitchen organization, small space storage, decluttering tips, home organization hacks">
+    <meta name="author" content="tidyhomehacks.com">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="TidyHomeHacks - Smart Home Organization Tips">
+    <meta property="og:description" content="Discover clever home organization and storage solutions for every room. Expert tips that actually work.">
+    <meta property="og:url" content="https://tidyhomehacks.com">
+    <meta property="og:site_name" content="tidyhomehacks.com">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TidyHomeHacks - Smart Home Organization Tips">
+    <meta name="twitter:description" content="Discover clever home organization and storage solutions for every room.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://tidyhomehacks.com">
+    
+    <!-- 样式表 -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- 结构化数据 -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "tidyhomehacks.com",
+        "url": "https://tidyhomehacks.com",
+        "description": "Smart home organization and storage solutions for every room",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://tidyhomehacks.com/guides.html?search={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <!-- Logo SVG - House with Box -->
+                <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+                    <path d="M18 3L3 15V33H15V23H21V33H33V15L18 3Z" fill="url(#homeGrad)" stroke="url(#homeGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <rect x="12" y="14" width="5" height="4" rx="0.5" fill="white"/>
+                    <rect x="19" y="14" width="5" height="4" rx="0.5" fill="white"/>
+                    <rect x="14" y="25" width="8" height="8" rx="1" fill="white"/>
+                    <rect x="16" y="27" width="4" height="4" rx="0.5" fill="url(#homeGrad)"/>
+                    <defs>
+                        <linearGradient id="homeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4A90B8"/>
+                            <stop offset="100%" style="stop-color:#5CB8A5"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>TidyHomeHacks</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="guides.html">All Hacks</a></li>
+                <li><a href="guides.html?category=kitchen">Kitchen</a></li>
+                <li><a href="guides.html?category=bedroom">Bedroom</a></li>
+                <li><a href="guides.html?category=closet">Closet</a></li>
+            </ul>
+            
+            <!-- 汉堡菜单按钮 -->
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Transform Your Home with Clever Organization</h1>
+                <p class="subtitle">Practical storage solutions and organization tips for every room in your home. From kitchen pantries to closet makeovers, we've got you covered.</p>
+                
+                <!-- 搜索框 -->
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search organization tips (e.g., closet organization)..." aria-label="Search guides">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Browse by Category -->
+    <section class="section categories-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">🗂️ Browse by Category</h2>
+                <p class="section-subtitle">Find organization solutions for any space</p>
+            </div>
+            
+            <div class="categories-grid" id="categoriesGrid">
+                <!-- Categories will be rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Organization Hacks -->
+    <section class="section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">✨ Popular Organization Hacks</h2>
+                <p class="section-subtitle">Our most helpful and trending storage tips</p>
+            </div>
+            
+            <div class="hacks-grid" id="featuredArticles">
+                <!-- Articles will be rendered by JS -->
+            </div>
+            
+            <div class="text-center mt-xl">
+                <a href="guides.html" class="btn btn-secondary">View All Hacks →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Tips -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">📚 Latest Tips & Tricks</h2>
+                <p class="section-subtitle">Fresh organization ideas just for you</p>
+            </div>
+            
+            <div class="hacks-grid" id="latestArticles">
+                <!-- Articles will be rendered by JS -->
+            </div>
+            
+            <div class="text-center mt-xl">
+                <a href="guides.html" class="btn btn-primary">Browse All Articles →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why TidyHomeHacks -->
+    <section class="section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">💡 Why TidyHomeHacks?</h2>
+                <p class="section-subtitle">Your trusted source for home organization</p>
+            </div>
+            
+            <div class="categories-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                <div class="category-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🎯</div>
+                    <h3>Practical Solutions</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem;">Tips that actually work in real homes</p>
+                </div>
+                
+                <div class="category-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">💰</div>
+                    <h3>Budget-Friendly</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem;">Organize without breaking the bank</p>
+                </div>
+                
+                <div class="category-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">📏</div>
+                    <h3>Room-by-Room</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem;">Targeted advice for every space</p>
+                </div>
+                
+                <div class="category-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🔄</div>
+                    <h3>Always Fresh</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem;">New tips added regularly</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="guides.html">All Hacks</a></li>
+                        <li><a href="guides.html?category=kitchen">Kitchen</a></li>
+                        <li><a href="guides.html?category=bedroom">Bedroom</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="guides.html?category=bathroom">Bathroom</a></li>
+                        <li><a href="guides.html?category=closet">Closet</a></li>
+                        <li><a href="guides.html?category=garage">Garage</a></li>
+                        <li><a href="guides.html?category=small-spaces">Small Spaces</a></li>
+                        <li><a href="guides.html?category=seasonal">Seasonal</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Popular Articles</h4>
+                    <ul>
+                        <li><a href="guides/kitchen-cabinet-organization.html">Kitchen Cabinet Hacks</a></li>
+                        <li><a href="guides/maximize-closet-space.html">Maximize Closet Space</a></li>
+                        <li><a href="guides/konmari-wardrobe.html">KonMari Method</a></li>
+                        <li><a href="guides/garage-organization-weekend.html">Garage Organization</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 TidyHomeHacks.com. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

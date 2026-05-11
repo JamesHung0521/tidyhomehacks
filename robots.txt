@@ -1,0 +1,22 @@
+# robots.txt for tidyhomehacks.com
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://tidyhomehacks.com/sitemap.xml
+
+# Crawl-delay directive (optional, be polite to servers)
+Crawl-delay: 1
+
+# Block common bot traps and admin areas
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /api/
+
+# Allow important resources for rendering
+Allow: /css/
+Allow: /js/
+Allow: /guides/
+Allow: /images/
